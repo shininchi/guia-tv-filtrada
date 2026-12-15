@@ -1,0 +1,25 @@
+# source  channel id (as in https://epgshare01.online/epgshare01/epg_ripper_<source>.xml.gz)
+DE1 ORF.SPORT.+.de
+DE1 Sky.Sport.1.de
+DE1 Sky.Sport.2.de
+IT1 SuperTennis.HD.it
+PL1 CANAL+.Sport.2.HD.pl
+PL1 CANAL+.Sport.3.HD.pl
+PL1 CANAL+.Sport.4.HD.pl
+PL1 CANAL+.Sport.HD.pl
+PL1 Eurosport.1.HD.pl
+PL1 Polsat.Sport.Extra.HD.pl
+PL1 Polsat.Sport.Fight.HD.pl
+PL1 Polsat.Sport.HD.pl
+PL1 Polsat.Sport.Premium.1.pl
+PL1 Polsat.Sport.Premium.2.pl
+PL1 Sportklub.HD.pl
+PL1 TVP.Sport.HD.pl
+TR1 Bein.Sports.Haber.tr
+TR1 Beinsports.2.tr
+TR1 Beinsports.3.tr
+TR1 Beinsports.4.tr
+TR1 Beinsports.tr
+US2 Altitude.Sports.us2
+US2 FS1.Fox.Sports.1.HD.us2
+US2 FS2.Fox.Sports.2.HD.us2

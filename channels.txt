@@ -3,6 +3,9 @@ DE1 ORF.SPORT.+.de
 DE1 Sky.Sport.1.de
 DE1 Sky.Sport.2.de
 IT1 SuperTennis.HD.it
+NL1 ESPN.2.nl
+NL1 ESPN.4.nl
+NL1 ESPN.nl
 NL1 Ziggo.Sport.1.nl
 NL1 Ziggo.Sport.2.nl
 NL1 Ziggo.Sport.6.nl
@@ -28,6 +31,8 @@ TR1 Beinsports.3.tr
 TR1 Beinsports.4.tr
 TR1 Beinsports.tr
 US2 Altitude.Sports.us2
+US2 ESPN.HD.us2
+US2 ESPN2.HD.us2
 US2 FS1.Fox.Sports.1.HD.us2
 US2 FS2.Fox.Sports.2.HD.us2
 dobleM 24 Horas
@@ -65,9 +70,6 @@ dobleM DE | sportdigital
 dobleM DKISS
 dobleM DMAX
 dobleM Divinity
-dobleM ESPN
-dobleM ESPN 2
-dobleM ESPN 4
 dobleM El 33 Catalunya
 dobleM El Toro TV
 dobleM Energy
@@ -76,6 +78,9 @@ dobleM Eurosport 1 HD
 dobleM Eurosport 2
 dobleM FANPLAY TV Primera Federación 1
 dobleM FANPLAY TV Primera Federación 2
+dobleM FR · beIN SPORTS 1
+dobleM FR · beIN SPORTS 2
+dobleM FR · beIN SPORTS 3
 dobleM Factoría de Ficción
 dobleM Historia
 dobleM La 1 HD

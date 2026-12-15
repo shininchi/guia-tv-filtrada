@@ -20,6 +20,7 @@ jobs:
       - uses: actions/checkout@v5
         with:
           ref: main
+          fetch-depth: 2 # with only one commit, the amend below would drop the history
       - run: python3 build_guide.py
       - name: Publish
         run: |

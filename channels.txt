@@ -10,6 +10,10 @@ PL1 CANAL+.Sport.2.HD.pl
 PL1 CANAL+.Sport.3.HD.pl
 PL1 CANAL+.Sport.4.HD.pl
 PL1 CANAL+.Sport.HD.pl
+PL1 Eleven.Sports.1.HD.pl
+PL1 Eleven.Sports.2.HD.pl
+PL1 Eleven.Sports.3.HD.pl
+PL1 Eleven.Sports.4.HD.pl
 PL1 Eurosport.1.HD.pl
 PL1 Polsat.Sport.Extra.HD.pl
 PL1 Polsat.Sport.Fight.HD.pl

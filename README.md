@@ -1,7 +1,7 @@
 # Guía de TV filtrada
 
-Guía XMLTV pequeña con unos pocos canales deportivos internacionales, sacada cada noche de [epgshare01](https://epgshare01.online).
+Guía XMLTV con solo unos pocos canales, para que pese poco. Se actualiza cuatro veces al día con los programas de [dobleM](https://github.com/davidmuma/EPG_dobleM) y [epgshare01](https://epgshare01.online).
 
 Dirección de la guía: `https://raw.githubusercontent.com/shininchi/guia-tv-filtrada/main/guia.xml.gz`
 
-Para añadir o quitar canales, edita `channels.txt` y lanza "Update guide" en la pestaña Actions.
+Los canales están en `channels.txt`. Al cambiarlo, la guía se genera de nuevo. Antes de editar una copia local, ejecuta `git pull --rebase`: cada actualización sustituye a la anterior.

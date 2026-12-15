@@ -1,8 +1,11 @@
-# source  channel id (as in https://epgshare01.online/epgshare01/epg_ripper_<source>.xml.gz)
+# source  channel id. Sources: dobleM, or the <source> of https://epgshare01.online/epgshare01/epg_ripper_<source>.xml.gz
 DE1 ORF.SPORT.+.de
 DE1 Sky.Sport.1.de
 DE1 Sky.Sport.2.de
 IT1 SuperTennis.HD.it
+NL1 Ziggo.Sport.1.nl
+NL1 Ziggo.Sport.2.nl
+NL1 Ziggo.Sport.6.nl
 PL1 CANAL+.Sport.2.HD.pl
 PL1 CANAL+.Sport.3.HD.pl
 PL1 CANAL+.Sport.4.HD.pl
@@ -23,3 +26,143 @@ TR1 Beinsports.tr
 US2 Altitude.Sports.us2
 US2 FS1.Fox.Sports.1.HD.us2
 US2 FS2.Fox.Sports.2.HD.us2
+dobleM 24 Horas
+dobleM AXN Movies HD
+dobleM Antena 3 HD
+dobleM Atreseries
+dobleM Be Mad
+dobleM Betevé
+dobleM Boing
+dobleM Canal FlixOlé 1
+dobleM Canal FlixOlé 2
+dobleM Canal Sur Andalucía
+dobleM Clan
+dobleM Cuatro HD
+dobleM DAZN 1 BAR
+dobleM DAZN 1 HD
+dobleM DAZN 2 BAR
+dobleM DAZN 2 HD
+dobleM DAZN 3 HD
+dobleM DAZN 4 HD
+dobleM DAZN Baloncesto
+dobleM DAZN Baloncesto 2
+dobleM DAZN Baloncesto 3
+dobleM DAZN F1 HD
+dobleM DAZN LaLiga 2 HD
+dobleM DAZN LaLiga HD
+dobleM DAZN Liga F
+dobleM DAZN MotoGP
+dobleM DE | Rally TV
+dobleM DE | Sky Sport News
+dobleM DE | Sky Sport Tennis
+dobleM DE | sport1
+dobleM DE | sport1+
+dobleM DE | sportdigital
+dobleM DKISS
+dobleM DMAX
+dobleM Divinity
+dobleM ESPN
+dobleM ESPN 2
+dobleM ESPN 4
+dobleM El 33 Catalunya
+dobleM El Toro TV
+dobleM Energy
+dobleM Esport 3
+dobleM Eurosport 1 HD
+dobleM Eurosport 2
+dobleM FANPLAY TV Primera Federación 1
+dobleM FANPLAY TV Primera Federación 2
+dobleM Factoría de Ficción
+dobleM Historia
+dobleM La 1 HD
+dobleM La 2
+dobleM La Sexta HD
+dobleM La Séptima
+dobleM LaLiga TV Hypermotion 2
+dobleM LaLiga TV Hypermotion 3
+dobleM LaLiga TV Hypermotion HD
+dobleM M+ Acción HD
+dobleM M+ Baloncesto
+dobleM M+ Baloncesto 2
+dobleM M+ Baloncesto 3
+dobleM M+ Baloncesto 5
+dobleM M+ Cine Español
+dobleM M+ Clásicos HD
+dobleM M+ Comedia HD
+dobleM M+ Deportes 2 HD
+dobleM M+ Deportes 3
+dobleM M+ Deportes 4
+dobleM M+ Deportes 5
+dobleM M+ Deportes 6
+dobleM M+ Deportes 7
+dobleM M+ Deportes 8
+dobleM M+ Deportes HD
+dobleM M+ Documentales HD
+dobleM M+ Drama HD
+dobleM M+ Estrenos HD
+dobleM M+ Golf 2 HD
+dobleM M+ Golf HD
+dobleM M+ Hits HD
+dobleM M+ Indie HD
+dobleM M+ LaLiga 2 HD
+dobleM M+ LaLiga 3 HD
+dobleM M+ LaLiga 4
+dobleM M+ LaLiga HD
+dobleM M+ Liga de Campeones 10
+dobleM M+ Liga de Campeones 11
+dobleM M+ Liga de Campeones 2 HD
+dobleM M+ Liga de Campeones 3 HD
+dobleM M+ Liga de Campeones 4
+dobleM M+ Liga de Campeones 5
+dobleM M+ Liga de Campeones 6
+dobleM M+ Liga de Campeones 7
+dobleM M+ Liga de Campeones 8
+dobleM M+ Liga de Campeones 9
+dobleM M+ Liga de Campeones HD
+dobleM M+ Originales HD
+dobleM M+ PopUp
+dobleM M+ PopUp 2
+dobleM M+ Vamos 2
+dobleM M+ Vamos 3
+dobleM M+ Vamos HD
+dobleM Mega
+dobleM Motorvision
+dobleM Movistar Plus HD
+dobleM Negocios TV
+dobleM Neox
+dobleM Nova
+dobleM Onetoro
+dobleM PT | DAZN 1
+dobleM PT | DAZN 2
+dobleM PT | DAZN 3
+dobleM PT | DAZN 4
+dobleM PT | DAZN 5
+dobleM PT | DAZN 6
+dobleM PT | Sport TV +
+dobleM PT | Sport TV 1
+dobleM PT | Sport TV 2
+dobleM PT | Sport TV 3
+dobleM PT | Sport TV 4
+dobleM PT | Sport TV 5
+dobleM PT | Sport TV 7
+dobleM Real Madrid TV
+dobleM Replay
+dobleM SX3
+dobleM SkyShowtime
+dobleM Somos
+dobleM TRECE
+dobleM Telecinco HD
+dobleM Teledeporte
+dobleM Telemadrid
+dobleM Ten
+dobleM Tennis Channel
+dobleM UK | Premier Sports 1
+dobleM UK | Premier Sports 2
+dobleM UK | Sky Sports +
+dobleM UK | Sky Sports Cricket
+dobleM UK | Sky Sports Football
+dobleM UK | Sky Sports Main Event
+dobleM UK | TNT Sports 1
+dobleM UK | TNT Sports 2
+dobleM UK | TNT Sports 3
+dobleM beIN SPORTS en español

@@ -11,9 +11,21 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
 SOURCE_URL = os.environ.get("SOURCE_URL", "https://epgshare01.online/epgshare01/epg_ripper_{}.xml.gz")
+SOURCE_URLS = {
+    "dobleM": "https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiafanart_sincolor1.xml.gz",
+}
 CHANNELS = "channels.txt"
 GUIDE = "guia.xml.gz"
 KEEP_PAST = timedelta(hours=6)
+
+
+def strip(element):
+    """Remove the spaces and line breaks between tags."""
+    for child in element.iter():
+        child.tail = None
+        if child.text and not child.text.strip():
+            child.text = None
+    return element
 
 
 def read_guide(stream, wanted):
@@ -27,10 +39,10 @@ def read_guide(stream, wanted):
         if event != "end" or depth != 0:
             continue
         if element.tag == "channel" and element.get("id") in wanted:
-            channels[element.get("id")] = element
+            channels[element.get("id")] = strip(element)
         elif element.tag == "programme" and element.get("channel") in wanted:
             if datetime.strptime(element.get("stop"), "%Y%m%d%H%M%S %z") > oldest:
-                programmes.setdefault(element.get("channel"), []).append(element)
+                programmes.setdefault(element.get("channel"), []).append(strip(element))
         root.clear()
     return {name: (channels[name], programmes[name]) for name in channels if name in programmes}
 
@@ -52,7 +64,7 @@ def main():
     updated = 0
     for source, channels in sources.items():
         try:
-            request = urllib.request.Request(SOURCE_URL.format(source), headers={"User-Agent": "Mozilla/5.0"})
+            request = urllib.request.Request(SOURCE_URLS.get(source, SOURCE_URL.format(source)), headers={"User-Agent": "Mozilla/5.0"})
             with urllib.request.urlopen(request, timeout=120) as response, gzip.open(response) as stream:
                 found = read_guide(stream, set(channels))
         except Exception as error:
@@ -60,7 +72,7 @@ def main():
             continue
         missing = [channel for channel in channels if channel not in found]
         if missing:
-            print(f"::warning::{source}: no programmes for {', '.join(missing)}")
+            print(f"{source}: no new programmes for {', '.join(missing)}")
         guide.update(found)
         updated += len(found)
         print(f"{source}: {len(found)} of {len(channels)} channels")
